@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#70dbf4">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>千层猫拳</title>
+<style>
+<!-- style.css -->
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="paw" viewBox="0 0 44 40" fill="currentColor">
+ <ellipse cx="6" cy="17" rx="4.6" ry="6.4" transform="rotate(-27 6 17)"/><ellipse cx="16" cy="8.5" rx="4.9" ry="6.7" transform="rotate(-9 16 8.5)"/>
+ <ellipse cx="28" cy="8.5" rx="4.9" ry="6.7" transform="rotate(9 28 8.5)"/><ellipse cx="38" cy="17" rx="4.6" ry="6.4" transform="rotate(27 38 17)"/>
+ <path d="M8 32c0-4 4-7 7-11 4-6 10-6 14 0 3 4 7 7 7 11 0 7-7 7-11 5-2-1-4-1-6 0-4 2-11 2-11-5Z"/>
+</symbol>
+<symbol id="volume" viewBox="0 0 32 32"><path d="M3 12h6l8-7v22l-8-7H3z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M22 11q4 5 0 10m4-15q8 10 0 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="mute" viewBox="0 0 32 32"><path d="M3 12h6l8-7v22l-8-7H3z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M22 12l8 8m0-8l-8 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="pause" viewBox="0 0 32 32"><path d="M10 7v18M22 7v18" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></symbol>
+<symbol id="homeIcon" viewBox="0 0 32 32"><path d="M3 15L16 4l13 11m-23-2v14h7v-8h6v8h7V13" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"/></symbol>
+<symbol id="trophy" viewBox="0 0 32 32"><g fill="#ffca39" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"><path d="M10 8H2q0 10 10 10M22 8h8q0 10-10 10M16 19v7M10 28h12"/><path d="M7 4h18c0 12-3 17-9 17S7 16 7 4Z"/></g></symbol>
+</defs></svg>
+<main id="game">
+ <canvas id="stage" aria-label="千层猫拳，怪物血条变成金黄色时点击出拳。60 秒内叠到 1000 层获胜。"></canvas>
+ <header>
+  <button class="round" id="sound" aria-label="关闭音效"><svg><use href="#volume"/></svg></button>
+  <button class="round" id="pauseBtn" aria-label="暂停" hidden><svg><use href="#pause"/></svg></button>
+  <div id="record"><svg><use href="#trophy"/></svg><span id="best">最高 0 层</span></div>
+ </header>
+ <h1 class="sr">千层猫拳</h1>
+ <div id="action">
+  <button id="punch"><svg><use href="#paw"/></svg><span id="punchText">点击出拳</span></button>
+  <div id="tip">点屏幕任意位置，或按空格</div>
+ </div>
+ <div id="overlay" hidden>
+  <section role="dialog" aria-modal="true" aria-labelledby="headline">
+   <div class="crest"><svg><use href="#paw"/></svg></div>
+   <h2 id="headline"></h2>
+   <div id="stats"></div>
+   <div class="row">
+    <button class="round" id="home" aria-label="回到首页"><svg><use href="#homeIcon"/></svg></button>
+    <button id="again">再来一局</button>
+   </div>
+  </section>
+ </div>
+ <div id="safe"></div>
+</main>
+<script>
+'use strict';
+(() => {
+<!-- art.js -->
+<!-- game.js -->
+})();
+</script>
+</body>
+</html>
